@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Dire Ebegbulem | Applied AI portfolio</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Biomedical engineer, pathfinding, with applied AI.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%235b0f20'/%3E%3Cpath d='M3 18h7l3-11 4 18 3-7h9' fill='none' stroke='%23fff' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1114);--ink:light-dark(#1a1417,#f7ebec);--soft:light-dark(#5f5157,#c9b2b7);--rose:light-dark(#fdebec,#2a171c);--line:light-dark(#f7cdd1,#43252c);--line2:light-dark(#eea3ab,#63343d);--red:light-dark(#c4122f,#ff8391);--wine:light-dark(#5b0f20,#3d0d19);--rule:light-dark(#e6d9db,#45303a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Schibsted Grotesk",Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0;font-weight:800}
+h2{font-size:36px}h3{font-size:22px}p{margin:0}a{color:inherit;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:3px}
+.band{padding:clamp(40px,5vw,72px) max(5vw,20px)}.in{max-width:1160px;margin:0 auto}
+.paper{background:var(--rose) repeating-linear-gradient(0deg,var(--line2) 0 1px,transparent 1px 40px);background-image:repeating-linear-gradient(0deg,var(--line2) 0 1px,transparent 1px 40px),repeating-linear-gradient(90deg,var(--line2) 0 1px,transparent 1px 40px),repeating-linear-gradient(0deg,var(--line) 0 1px,transparent 1px 8px),repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 8px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{padding:20px max(5vw,20px) 0}.top nav{display:flex;flex-wrap:wrap;gap:0 18px;font-weight:500;font-size:16px}
+.top nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.top nav a:hover{text-decoration:underline}
+.hello{padding:clamp(20px,3vw,44px) max(5vw,20px) clamp(24px,3vw,40px)}
+.hello .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px 48px;align-items:end}
+h1{font-size:clamp(44px,6.4vw,72px)}.hello p{font-size:20px;line-height:1.45;max-width:54ch}
+.strip{border-block:1px solid var(--line2)}.strip .fig{position:relative;height:clamp(220px,30vw,360px)}
+.strip svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.tr{fill:none;stroke:var(--ink);stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0;animation:run 3.2s ease-out 1}
+@keyframes run{from{stroke-dashoffset:1}}
+.marks{display:grid;grid-template-columns:36fr 30fr 34fr;padding:14px 0;background:var(--bg)}
+.marks div{padding:0 max(1.4vw,10px);border-left:1px solid var(--rule)}.marks div:first-child{border:0;padding-left:max(5vw,20px)}
+.marks b{display:block;font-weight:700;line-height:1.25}.marks span{color:var(--soft);font-size:15px}
+@media(max-width:700px){.hello .in{grid-template-columns:minmax(0,1fr)}.hello p{font-size:18px}.marks{font-size:15px}.marks span{font-size:14px}}
+</style>
+<header class="top"><div class="in"><nav aria-label="Sections"><a href="#about">About</a><a href="#work">Work</a><a href="#resume">Résumé</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav></div></header>
+<section class="hello"><div class="in"><h1>Dire Ebegbulem</h1>
+<p>Biomedical engineer, pathfinding, with applied AI. I spent 2025 inspecting Toronto transit construction, and now I build models that learn from data.</p></div></section>
+<section class="strip" aria-label="Career so far"><div class="paper"><div class="fig"><svg id="ecg" role="img" aria-label="One continuous line that starts as a heartbeat, becomes building steps, then rises as a learning curve"></svg></div></div>
+<div class="marks"><div><b>Biomedical engineering</b><span>Degree, 2023</span></div><div><b>Transit inspection</b><span>2025</span></div><div><b>Applied AI</b><span>2026 to 2027</span></div></div></section>
+
+<style>
+.about .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:20px 56px}.about p+p{margin-top:16px}.about .t{max-width:64ch}
+@media(max-width:700px){.about .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about"><div class="in"><h2>I like work that gets checked</h2><div class="t">
+<p>I finished my Bachelor of Engineering in Biomedical Engineering at Toronto Metropolitan University in 2023. In 2025 I worked as an inspector on TTC and Ontario Line projects. The job was easy to describe and hard to do well: look closely, write down exactly what you see, and make sure it gets fixed.</p>
+<p>In September 2026 I started Applied A.I. Solutions Development at George Brown Polytechnic. Building a model feels familiar. Like a concrete pour, it’s only as good as the checking behind it.</p>
+<p>I’m looking for a co-op in the Toronto area, ideally using AI on medical signals and images, where that checking matters most.</p></div></div></section>
+
+<style>
+.work{border-top:1px solid var(--rule)}.work .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 40px;margin-top:32px}
+.art{color-scheme:light;border:1px solid var(--line2);height:clamp(190px,24vw,270px);overflow:hidden;margin-bottom:18px}.art svg{width:100%;height:100%;display:block}
+.work h3+span{display:block;color:var(--soft);font-size:15px;margin:6px 0 10px}.work article p+p{margin-top:10px}.work article{max-width:60ch}
+.i{fill:var(--ink)}.w{fill:var(--bg)}.r{fill:var(--red)}.s{fill:none;stroke:var(--ink);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.sr{fill:none;stroke:var(--red);stroke-width:4;stroke-linecap:round}
+@media(max-width:700px){.work .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band work" id="work"><div class="in"><h2>Work samples</h2><div class="g">
+
+<article><div class="art paper"><svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Three penguins, one of each species">
+<defs><g id="pg"><path class="i" d="M0-74c26 0 34 22 34 46 16 22 14 70 8 92-4 18-80 18-84 0-6-22-8-70 8-92 0-24 8-46 34-46z"/><path class="w" d="M0-30c22 0 28 30 28 58s-8 40-28 40-28-12-28-40 6-58 28-58z"/><path class="i" d="M-38-6c-16 18-22 44-18 62 10-6 18-20 20-34zM38-6c16 18 22 44 18 62-10-6-18-20-20-34z"/><path class="r" d="M-26 74h22v8h-28zM26 74H4v8h28z"/></g></defs>
+<g transform="translate(84 136)"><use href="#pg"/><circle class="w" cx="-12" cy="-50" r="8"/><circle class="w" cx="12" cy="-50" r="8"/><circle class="i" cx="-12" cy="-50" r="3.5"/><circle class="i" cx="12" cy="-50" r="3.5"/><path class="r" d="M-7-41h14L0-30z"/></g>
+<g transform="translate(200 136)"><use href="#pg"/><path class="w" d="M-25-54c6-10 44-10 50 0 2 16-4 34-25 34s-27-18-25-34z"/><path class="s" style="stroke-width:3" d="M-27-42c6 20 48 20 54 0"/><circle class="i" cx="-11" cy="-47" r="4"/><circle class="i" cx="11" cy="-47" r="4"/><path class="i" d="M-6-40H6L0-30z"/></g>
+<g transform="translate(316 136)"><use href="#pg"/><path class="w" d="M-24-54c4-12 44-12 48 0-10 2-18-6-24-6s-14 8-24 6z"/><circle class="w" cx="-12" cy="-46" r="4"/><circle class="w" cx="12" cy="-46" r="4"/><path class="r" d="M-8-41H8L0-26z"/></g></svg></div>
+<h3>Penguin species classification</h3><span>Team project, fall 2026. Python, scikit-learn, Google Colab</span>
+<p>Adélie, Chinstrap or Gentoo? Our team trained five models to tell them apart: logistic regression, decision tree, random forest, SGD and SVM.</p><p><b>My part:</b> I explained how GridSearchCV tuned the models, and presented our conclusions to the class.</p></article>
+
+<article><div class="art paper"><svg id="wave" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid meet" role="img" aria-label="A sound wave with one section marked in red"></svg></div>
+<h3>pr00f, a song mix checker</h3><span>Personal project, in development, 2026</span>
+<p>I mix music, and it’s easy to stop hearing your own mistakes. “pr00f” analyzes a finished track for problems, such as backing vocals covering the lead or an uneven mix, and compares it with a reference song. The goal is a score out of 100, where a perfect mix is “fullpr00f.”</p><p><b>My part:</b> I’m designing the checks, starting with the problems I run into most. <a href="https://github.com/hiiimdire/pr00f">See pr00f on GitHub</a></p></article>
+
+<article><div class="art paper"><svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid meet" role="img" aria-label="An electric van on a delivery route with its battery partly used">
+<path class="sr" stroke-dasharray="2 12" d="M30 60c50-40 90 30 150 4s110-30 180 6"/><circle class="r" cx="30" cy="60" r="8"/><circle class="r" cx="180" cy="64" r="6"/><circle class="r" cx="360" cy="70" r="8"/>
+<path class="i" d="M20 206h360v4H20z"/><path class="i" d="M90 108h132v84H90zM228 122h44c10 0 16 6 22 16l18 26c12 2 18 8 18 18v10H228z"/><path class="w" d="M240 132h28c8 0 12 4 16 10l14 20h-58z"/>
+<circle class="i" cx="130" cy="194" r="21"/><circle class="w" cx="130" cy="194" r="9"/><circle class="i" cx="286" cy="194" r="21"/><circle class="w" cx="286" cy="194" r="9"/>
+<rect x="112" y="128" width="84" height="36" rx="5" class="w"/><rect x="196" y="139" width="6" height="14" class="w"/><rect x="118" y="134" width="20" height="24" class="r"/><rect x="142" y="134" width="20" height="24" class="r"/></svg></div>
+<h3>Dispatch help for electric vans</h3><span>Team concept, Design Thinking, fall 2026</span>
+<p>Small courier companies switching to electric vans need to know if a van can finish its route, especially in winter. Our concept gives the dispatcher one answer before it leaves: go, caution or swap van.</p><p><b>My part:</b> I mapped the dispatcher’s future experience step by step, and chose public data on fleets, electricity rates and vehicle range to support it.</p></article>
+
+<article><div class="art paper"><svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Flight paths fanning out from one airport">
+<g class="s"><path d="M60 196C90 90 200 60 250 70"/><path d="M60 196C120 110 240 100 320 126"/><path d="M60 196C130 160 260 160 352 190"/></g><path class="sr" style="stroke-width:5" d="M60 196C70 60 190 10 330 46"/>
+<circle class="i" cx="60" cy="196" r="13"/><circle class="w" cx="60" cy="196" r="5"/><circle class="i" cx="250" cy="70" r="7"/><circle class="i" cx="320" cy="126" r="7"/><circle class="i" cx="352" cy="190" r="7"/><circle class="r" cx="330" cy="46" r="9"/>
+<g transform="translate(196 50) rotate(-10)"><path class="r" d="M34 0c0 4-6 6-12 6H8l-14 24h-9l7-24h-16l-6 9h-7l4-15-4-15h7l6 9H-8l-7-24h9L8-6h14c6 0 12 2 12 6z"/></g></svg></div>
+<h3>U.S. flights data analysis</h3><span>Team project, fall 2026</span>
+<p>A term-long project that took a U.S. flights dataset from cleaning through to a final report and presentation.</p><p><b>My part:</b> I compared results from one period to the next, and wrote the business context and data quality sections.</p></article>
+</div></div></section>
+
+<style>
+.cv .row{display:grid;grid-template-columns:200px minmax(0,1fr);gap:6px 40px;padding:24px 0;border-top:1px solid var(--rule)}.cv .in>h2{margin-bottom:28px}
+.cv h3{margin:0 0 2px}.cv .when{color:var(--soft);font-size:16px}.cv .org{color:var(--soft)}.cv ul{margin:10px 0 0;padding-left:20px;max-width:72ch}.cv li+li{margin-top:5px}
+.cv .sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px}.cv .sk b{display:block;border-bottom:3px solid var(--red);padding-bottom:6px;margin-bottom:8px}.cv .sk .m{border-color:var(--line2)}.cv .sk .l{border-color:var(--rule)}.cv .sk p{line-height:1.7}
+.cv{border-top:1px solid var(--rule)}.cred{border-top:1px solid var(--rule)}.cred .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px 40px;margin-top:28px}.cred .cards{display:grid;gap:20px;align-content:space-between}.cred .cards div{background:var(--rose);padding:24px}.cred .cards div p{margin-top:8px}.cred .bh{margin-top:40px}.crs{list-style:none;margin:14px 0 0;padding:0;columns:2;column-gap:40px}.crs li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid var(--rule);break-inside:avoid}.cred figure{margin:0}.cred img{display:block;width:100%;height:auto;border:1px solid var(--rule)}.cred figcaption{color:var(--soft);font-size:15px;margin-top:8px}
+@media(max-width:700px){.cv .row{grid-template-columns:minmax(0,1fr)}.cv .sk{gap:0 14px;font-size:15px}.cred .g{grid-template-columns:minmax(0,1fr)}.crs{columns:1}}
+</style>
+<section class="band cv" id="resume"><div class="in"><h2>Résumé</h2>
+<div class="row"><h3>Highlights</h3><ul style="margin-top:0"><li>Biomedical engineering graduate completing a graduate certificate in applied artificial intelligence</li><li>Hands-on experience comparing and tuning classification models in Python</li><li>Coursework in machine learning, mathematics for machine learning, big data and data visualization</li><li>10 months of inspection experience on Toronto transit projects, documented in daily technical reports</li><li>Experienced in resolving issues with contractors, engineers and public agencies</li></ul></div>
+<div class="row"><h3>Skills</h3><div class="sk"><div><b>Advanced</b><p>MATLAB<br>Excel<br>ArchiCAD*</p></div><div><b class="m">Intermediate</b><p>Python<br>VS Code<br>Power BI<br>AutoCAD</p></div><div><b class="l">Basic</b><p>scikit-learn, Google Colab, <a href="https://github.com/hiiimdire">GitHub</a>, MongoDB, SolidWorks, Microsoft Project, Primavera, SAP, o9</p></div></div><span></span><span class="when">* Intermediate to advanced</span></div>
+<div class="row"><span class="when">May 2022 – August 2026</span><div><h3>Banquet Server/Bartender</h3><div class="org">Royal Canadian Yacht Club, Toronto (part-time)</div><ul><li>Delivered banquet and bar service for four years alongside studies and inspection work</li><li>Guided newer staff on shift</li></ul></div></div>
+<div class="row"><span class="when">October – December 2025</span><div><h3>Student Construction Inspector</h3><div class="org">Toronto Transit Commission (TTC), Toronto</div><ul><li>Inspected civil and structural work on subway and light rail projects against drawings, specifications, codes and TTC standards</li><li>Documented non-conforming work in daily reports, deficiency logs and punch lists, and coordinated fixes</li><li>Monitored concrete and structural work in active rail environments under strict safety controls</li></ul></div></div>
+<div class="row"><span class="when">July – October 2025</span><div><h3>Environmental Inspector, South Core</h3><div class="org">Ontario Line (Metrolinx), Toronto</div><ul><li>Verified contractor compliance with the Environmental Management Plan, permits and regulations</li><li>Monitored dust, noise, spills, dewatering, contaminated soils and sediment control</li><li>Issued deficiency notices and coordinated corrective actions</li></ul></div></div>
+<div class="row"><span class="when">January – May 2025</span><div><h3>Student Construction Inspector</h3><div class="org">Toronto Transit Commission (TTC), Toronto</div><ul><li>Managed specifications, drawings and reports for transit infrastructure projects</li><li>Worked with internal and external stakeholders to resolve issues and secure approvals</li><li>Helped prepare tender documents and evaluate contractor proposals</li></ul></div></div>
+</div></section>
+
+<section class="band cred" id="credentials"><div class="in"><h2>Education and credentials</h2><div class="g"><div class="cards">
+<div><h3>Applied A.I. Solutions Development</h3><p>Graduate certificate, George Brown Polytechnic<br>September 2026 – June 2027 (expected)</p></div>
+<div><h3>Biomedical Engineering</h3><p>Bachelor of Engineering, Toronto Metropolitan University<br>June 2023</p></div>
+<p>References are available on request.</p></div>
+<figure><img src="diploma.jpg" width="1500" height="910" alt="Toronto Metropolitan University diploma: Bachelor of Engineering, Biomedical Engineering, June 2023"><figcaption>Bachelor of Engineering diploma, June 2023</figcaption></figure></div>
+<h3 class="bh">Coursework I’d bring to a health AI team</h3><ul class="crs"><li>Statistics</li><li>Introduction to Software</li><li>Anatomy</li><li>Physiology</li><li>Biomaterials</li><li>Design of Bio-MEMS</li></ul></div></section>
+
+<style>
+.end{background:var(--wine);color:#fff}.end .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 48px;align-items:center}.end p{margin-top:12px;font-size:20px}.end a{overflow-wrap:anywhere}
+.end button{font-family:inherit;font-size:17px;font-weight:700;min-height:52px;padding:0 24px;border:0;border-radius:4px;background:#fff;color:#5b0f20;cursor:pointer}.end button:hover{background:#fdebec}.end :focus-visible{outline-color:#fff}
+@media(max-width:700px){.end .in{grid-template-columns:minmax(0,1fr)}.end button{justify-self:start}.end p{font-size:17px}}
+</style>
+<footer class="band end" id="contact"><div class="in"><div><h2>Let’s talk</h2><p><a href="mailto:chukwudire.ebegbulem@georgebrown.ca">chukwudire.ebegbulem@georgebrown.ca</a><br><a href="mailto:direebegbulem@gmail.com">direebegbulem@gmail.com</a><br><a href="https://github.com/hiiimdire">github.com/hiiimdire</a></p></div><button id="copy" type="button">Copy email</button></div></footer>
+
+<script>{
+const s=document.getElementById('ecg');
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight,b=H*.66,n=W<600?2:4,a=W*.36,c=W*.66;let d=`M0 ${b}`;
+for(let i=0;i<n;i++){const w=a/n,x=i*w,u=k=>(x+w*k).toFixed(1);
+d+=`H${u(.18)}q${w*.06} ${-H*.1} ${w*.12} 0H${u(.4)}L${u(.44)} ${b+H*.06}L${u(.5)} ${H*.14}L${u(.57)} ${b+H*.16}L${u(.62)} ${b}H${u(.7)}q${w*.09} ${-H*.16} ${w*.18} 0H${u(1)}`}
+const st=W<600?[.2,0,.36]:[.14,0,.3,.42,.1,0,.24],m=st.length,q=c-a;d+=`H${a+q*.08}`;
+st.forEach((v,i)=>{const x0=a+q*(.08+.84*i/m),x1=a+q*(.08+.84*(i+1)/m);d+=`L${x0} ${b-H*v}H${x1}`});d+=`V${b}H${c}`;
+const top=H*.2,N=60,sg=x=>1/(1+Math.exp(-x));for(let i=1;i<=N;i++){const t=i/N;d+=`L${(c+(W-c)*t).toFixed(1)} ${(b-(b-top)*(sg((t-.5)*12)-sg(-6)*(1-t))).toFixed(1)}`}
+let o='';const P=[[.1,.5],[.28,.1],[.42,.75],[.6,.3],[.2,.95],[.75,.8],[.5,.02],[.92,.45]];for(let i=0;i<16;i++){const hi=i%2,[p,y]=P[i>>1];
+const x=c+(W-c)*(hi?.64+p*.3:.06+p*.32),yy=hi?top+H*(.16+y*.2):b-H*(.1+y*.2);o+=`<circle cx="${x.toFixed(1)}" cy="${yy.toFixed(1)}" r="${W<600?3.5:5.5}" fill="${hi?'var(--red)':'var(--rose)'}" stroke="${hi?'var(--red)':'var(--ink)'}" stroke-width="2"/>`}
+s.innerHTML=o+`<path class="tr" pathLength="1" d="${d}"/>`};
+let last=0;const ro=new ResizeObserver(()=>{if(s.clientWidth!==last){last=s.clientWidth;draw()}});ro.observe(s);
+let w='',k=11;for(let i=0;i<44;i++){k=k*16807%2147483647;const p=k/2147483647,hot=i>25&&i<34,h=hot?130+p*70:(24+p*70)*(1-Math.abs(i-21)/46);w+=`<rect x="${24+i*8}" y="${120-h/2}" width="5" height="${h.toFixed(1)}" rx="2.5" class="${hot?'r':'i'}"/>`}
+document.getElementById('wave').innerHTML=w;
+const bt=document.getElementById('copy');bt.addEventListener('click',()=>{navigator.clipboard.writeText('chukwudire.ebegbulem@georgebrown.ca').then(()=>{bt.textContent='Copied'},()=>{bt.textContent='Select the address to copy'}).finally(()=>setTimeout(()=>bt.textContent='Copy email',2000))});
+}</script>
+</body></html>
